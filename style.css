@@ -1,0 +1,58 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #000;
+  overflow: hidden;
+  font-family: system-ui, 'Segoe UI', sans-serif;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  left: 20px;
+  top: 18px;
+  color: #fff;
+  pointer-events: none;
+}
+
+#hud b {
+  font-size: 22px;
+  letter-spacing: -0.3px;
+}
+
+#hud b span {
+  color: #ff8fb8;
+}
+
+#stages {
+  margin-top: 8px;
+  display: flex;
+  gap: 14px;
+  font: 12px ui-monospace, Consolas, monospace;
+  color: #555a6b;
+}
+
+#stages i {
+  font-style: normal;
+}
+
+#stages i.on {
+  color: #fff;
+}
+
+#stages i.done {
+  color: #8bd99a;
+}
+
+#hint {
+  position: fixed;
+  bottom: 16px;
+  width: 100%;
+  text-align: center;
+  color: #5d6070;
+  font: 12px ui-monospace, Consolas, monospace;
+  pointer-events: none;
+}
